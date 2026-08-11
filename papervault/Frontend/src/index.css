@@ -1,0 +1,166 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap');
+
+/* ROOT VARIABLES (DARK THEME DEFAULT) */
+:root {
+  --bg: #0d0f14;
+  --surface: #13161e;
+  --surface2: #1a1e29;
+  --surface3: #21263a;
+
+  --border: rgba(255,255,255,0.08);
+  --border2: rgba(255,255,255,0.13);
+
+  --text: #e8eaf0;
+  --muted: #8890a4;
+
+  --accent: #7c6ff7;
+  --accent-dim: rgba(124,111,247,0.15);
+
+  --teal: #4fd1b5;
+  --teal-dim: rgba(79,209,181,0.12);
+
+  --amber: #f5a623;
+  --amber-dim: rgba(245,166,35,0.12);
+
+  --coral: #f07060;
+  --coral-dim: rgba(240,112,96,0.12);
+
+  --green: #4caf7d;
+  --blue: #4a9eff;
+
+  --r: 12px;
+  --r-sm: 8px;
+  --r-lg: 16px;
+}
+
+/* LIGHT THEME */
+:root.light {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --surface2: #f0f1f4;
+  --surface3: #e4e6ec;
+
+  --border: rgba(0,0,0,0.08);
+  --border2: rgba(0,0,0,0.13);
+
+  --text: #111318;
+  --muted: #6b7280;
+
+  --accent: #5b50e8;
+  --accent-dim: rgba(91,80,232,0.1);
+
+  --teal: #0e9e80;
+  --teal-dim: rgba(14,158,128,0.1);
+
+  --amber: #c47f0a;
+  --amber-dim: rgba(196,127,10,0.1);
+
+  --coral: #d4503c;
+  --coral-dim: rgba(212,80,60,0.1);
+
+  --green: #2d8a58;
+  --blue: #1d76d2;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE LAYOUT */
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Sora', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface3);
+  border-radius: 4px;
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+}
+
+/* GLOW EFFECTS */
+.glow-accent {
+  box-shadow: 0 0 24px rgba(124,111,247,0.2);
+}
+
+.glow-teal {
+  box-shadow: 0 0 24px rgba(79,209,181,0.15);
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ANIMATION CLASSES */
+.fade-up {
+  animation: fadeUp 0.4s ease both;
+}
+
+.fade-up-1 {
+  animation: fadeUp 0.4s 0.05s ease both;
+}
+
+.fade-up-2 {
+  animation: fadeUp 0.4s 0.1s ease both;
+}
+
+.fade-up-3 {
+  animation: fadeUp 0.4s 0.15s ease both;
+}
+
+.fade-up-4 {
+  animation: fadeUp 0.4s 0.2s ease both;
+}
+
+.fade-up-5 {
+  animation: fadeUp 0.4s 0.25s ease both;
+}

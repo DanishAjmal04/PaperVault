@@ -1,0 +1,166 @@
+.tp-page {
+  max-width: 900px;
+}
+
+/* TITLE */
+.tp-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* FILTERS (🔥 NEW - IMPORTANT) */
+.tp-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.tp-filters select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+  .tp-filters select {
+  min-width: 160px;
+}
+}
+
+.tp-filters select:focus {
+  border-color: var(--accent);
+}
+
+/* SEARCH */
+.tp-search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  transition: border-color 0.2s;
+}
+
+.tp-search-box:focus-within {
+  border-color: var(--accent);
+}
+
+.tp-search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: none;
+  font-size: 14px;
+  color: var(--text);
+  font-family: 'Sora', sans-serif;
+}
+
+.tp-search-box svg {
+  color: var(--muted);
+}
+
+.tp-search-box svg:last-child {
+  cursor: pointer;
+}
+
+/* LOADER */
+.tp-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--surface2);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  display: block;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* GRID */
+.pdf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+/* CARD */
+.pdf-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.2s;
+}
+
+.pdf-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border2);
+}
+
+/* ICON */
+.pdf-card svg {
+  color: var(--accent);
+}
+
+/* TITLE */
+.pdf-card h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* META */
+.pdf-card p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* DOWNLOAD BUTTON */
+.pdf-card a {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.pdf-card a:hover {
+  background: #6a5ee0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .pdf-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .pdf-grid {
+    grid-template-columns: 1fr;
+  }
+}
