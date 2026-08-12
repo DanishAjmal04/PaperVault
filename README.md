@@ -9,17 +9,16 @@ The aim of PaperVault is to empower students with intelligent, accessible exam p
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="assets/screenshot1.png" alt="Dashboard" width="800" />
-  <p><em>Dashboard</em></p>
+  <img src="assets/img1.png" alt="Dashboard" width="800" />
 
-  <img src="assets/screenshot2.png" alt="Past Paper Solver" width="800" />
-  <p><em>Past Paper Solver</em></p>
+  <img src="assets/img2.png" alt="Past Paper Solver" width="800" />
 
-  <img src="assets/screenshot3.png" alt="AI Examiner Analysis" width="800" />
-  <p><em>AI Examiner Analysis</em></p>
+  <img src="assets/img3.png" alt="AI Examiner Analysis" width="800" />
 
-  <img src="assets/screenshot4.png" alt="Flashcards" width="800" />
-  <p><em>Flashcards</em></p>
+  <img src="assets/img4.png" alt="Flashcards" width="800" />
+  <img src="assets/img5.png" alt="Flashcards" width="800" />
+  <img src="assets/img6.png" alt="Flashcards" width="800" />
+
 </div>
 
 ## Key Features
@@ -58,52 +57,6 @@ Students struggle with scattered exam preparation resources, lack intelligent fe
 - User authentication and profile management
 - Real-time progress analytics
 
-## Installation & Setup
-
-### 1. Clone the Repository
-```bash
-git clone <repository-url>
-cd papervault
-```
-
-### 2. Backend Setup
-```bash
-cd Backend
-
-# Create virtual environment
-python -m venv venv
-
-# Activate virtual environment
-# On Windows:
-.\venv\Scripts\Activate.ps1
-# On macOS/Linux:
-source venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Apply migrations
-python manage.py migrate
-
-# Create superuser (for admin panel)
-python manage.py createsuperuser
-
-# Run development server
-python manage.py runserver
-```
-
-### 3. Frontend Setup
-```bash
-cd Frontend
-
-# Install dependencies
-npm install
-
-# Run development server
-npm run dev
-```
-
-Then visit: `http://127.0.0.1:5173/` (or the port shown in terminal)
 
 ## Key Pages & Features
 
@@ -126,15 +79,6 @@ Then visit: `http://127.0.0.1:5173/` (or the port shown in terminal)
 - `/api/examiner/` – Examiner reports generation
 - `/api/topical-filter/` – Topical paper filtering
 
-## 🌱 Future Enhancements
-
-1. **Cloud Deployment** – Deploy to AWS, Heroku, or DigitalOcean
-2. **Mobile App** – React Native mobile version
-3. **Advanced Analytics** – Predictive performance insights using ML
-4. **Real-time Collaboration** – Study groups and peer discussion forums
-5. **Video Solutions** – Step-by-step video explanations
-6. **Batch Paper Processing** – Automated paper upload and parsing
-7. **Payment Integration** – Premium features and subscriptions
 
 ## 🙌 Acknowledgements
 
